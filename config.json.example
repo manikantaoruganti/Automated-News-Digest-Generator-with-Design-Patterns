@@ -1,0 +1,11 @@
+{
+  "apiKey": "YOUR_NEWSAPI_KEY",
+  "categories": [
+    "technology",
+    "business",
+    "science",
+    "health",
+    "sports"
+  ],
+  "outputFile": "output/digest.html"
+}
